@@ -1,0 +1,36 @@
+name: Publish to CurseForge
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Grant execute permission for gradlew
+        run: chmod +x gradlew
+
+      - name: Build mod
+        run: ./gradlew build
+
+      - name: Upload to CurseForge
+        uses: Kir-Antipov/mc-publish@v3
+        with:
+          curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
+          curseforge-id: "1839763"
+          files: build/libs/*.jar
+          game-versions: "1.20.1"
+          loaders: forge
+          release-type: beta
+          changelog: "Automaticky publikovaná beta verze z GitHubu."
