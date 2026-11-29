@@ -7,7 +7,8 @@
   },
   "minecraft:adventure/adventuring_time": {
     "criteria": {
-      "minecraft:beach": "2026-11-25 15:58:25 +0100"
+      "minecraft:beach": "2026-11-25 15:58:25 +0100",
+      "minecraft:forest": "2026-11-25 22:55:14 +0100"
     },
     "done": false
   },
@@ -125,6 +126,12 @@
     },
     "done": true
   },
+  "fratob_witchery:recipes/tools/wand_of_light": {
+    "criteria": {
+      "has_mana_crystal": "2026-11-25 16:16:54 +0100"
+    },
+    "done": true
+  },
   "fratob_witchery:recipes/misc/mana_crystal": {
     "criteria": {
       "has_diamond": "2026-11-25 16:17:13 +0100"
@@ -170,12 +177,6 @@
   "minecraft:recipes/building_blocks/diamond_block": {
     "criteria": {
       "has_diamond": "2026-11-25 16:17:13 +0100"
-    },
-    "done": true
-  },
-  "fratob_witchery:recipes/tools/wand_of_light": {
-    "criteria": {
-      "has_mana_crystal": "2026-11-25 16:16:54 +0100"
     },
     "done": true
   },
