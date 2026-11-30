@@ -32,6 +32,8 @@ public class ModItems {
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> ICE_CRYSTAL = ITEMS.register("ice_crystal", 
             () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> FIRE_CRYSTAL = ITEMS.register("fire_crystal", 
+            () -> new Item(new Item.Properties()));
             
     public static final RegistryObject<Item> MANA_POWDER = ITEMS.register("mana_powder", 
             () -> new Item(new Item.Properties()));

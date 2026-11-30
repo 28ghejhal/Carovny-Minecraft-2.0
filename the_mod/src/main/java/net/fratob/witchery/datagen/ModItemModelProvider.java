@@ -22,6 +22,7 @@ public class ModItemModelProvider extends  ItemModelProvider {
         simpleTtem(ModItems.MANA_CRYSTAL);
         simpleTtem(ModItems.LIGHT_CRYSTAL);
         simpleTtem(ModItems.ICE_CRYSTAL);
+        simpleTtem(ModItems.FIRE_CRYSTAL);
         simpleTtem(ModItems.MANA_POWDER);
         simpleTtem(ModItems.WHITE_BERRIES);
         simpleTtem(ModItems.MANA_BERRIES);

@@ -1,5 +1,6 @@
-// 1.20.1	2026-11-30T09:35:40.4224313	Item Models: fratob_witchery
+// 1.20.1	2026-11-30T11:00:14.1211918	Item Models: fratob_witchery
 372fefcebf99fd7647473a489be719221e02d453 assets/fratob_witchery/models/item/crystal.json
+ea6230012f3f16d9c5fc8b276f0b529fc89913b0 assets/fratob_witchery/models/item/fire_crystal.json
 1e318d6db5d1fea27bf262f5ed822a7dd0e5186c assets/fratob_witchery/models/item/ice_crystal.json
 4ec4abe785224c804e0d040c7623d85ef4dd06cd assets/fratob_witchery/models/item/light_crystal.json
 0ee92711b994db9af381b34390d51b32deb418b3 assets/fratob_witchery/models/item/mana_berries.json
