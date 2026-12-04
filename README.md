@@ -9,7 +9,7 @@
 - Webový nástroj Blockbench na vytváření 3D modelů
 - Webový nástroj pro kreslení textur pro 2D itemy - nejspíše nástroj Resource Pak Creator
 - Případně použití AI pro výrobu 3D modelů a 2D textur
-- Pro distribuci jsme použili aplikaci Curseforge a náš mod naleznete: [zde](https://www.curseforge.com/minecraft/mc-mods/mrozouns-witchery)
+- Pro distribuci jsme použili aplikaci Curseforge a náš mod naleznete [zde](https://www.curseforge.com/minecraft/mc-mods/mrozouns-witchery)
 
 
 ## Jak toho dosáhneme:
