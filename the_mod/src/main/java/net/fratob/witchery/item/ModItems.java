@@ -22,7 +22,7 @@ public class ModItems {
             () -> new ItemNameBlockItem(ModBlocks.MANA_BERRY_BUSH.get(), new Item.Properties()));
 
 
-    public static final RegistryObject<Item> WAND_OF_LIGHT = ITEMS.register("wand_of_light", 
+    public static final RegistryObject<Item> WAND_OF_LIGHT = ITEMS.register("wand_of_light",
             () -> new WandOfLightItem(new Item.Properties().stacksTo(1)));
     public static final RegistryObject<Item> CRYSTAL = ITEMS.register("crystal", 
             () -> new Item(new Item.Properties()));

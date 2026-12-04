@@ -5,6 +5,7 @@ import java.util.function.Supplier;
 import net.fratob.witchery.Witchery;
 import net.fratob.witchery.block.custom.WhiteBerryBushBlock;
 import net.fratob.witchery.block.custom.ManaBerryBushBlock;
+import net.fratob.witchery.block.custom.TickingLight;
 import net.fratob.witchery.item.ModItems;
 import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.item.BlockItem;
@@ -30,7 +31,10 @@ public class ModBlocks {
     public static final RegistryObject<Block> WHITE_BERRY_BUSH = BLOCKS.register("white_berry_bush",
             () -> new WhiteBerryBushBlock(BlockBehaviour.Properties.copy(Blocks.SWEET_BERRY_BUSH).noLootTable()));
     public static final RegistryObject<Block> MANA_BERRY_BUSH = BLOCKS.register("mana_berry_bush",
-            () -> new ManaBerryBushBlock(BlockBehaviour.Properties.copy(Blocks.SWEET_BERRY_BUSH).noLootTable()));
+            () -> new ManaBerryBushBlock(BlockBehaviour.Properties.copy(Blocks.SWEET_BERRY_BUSH).noLootTable().randomTicks()));
+
+    public static final RegistryObject<Block> TICKING_LIGHT = BLOCKS.register("ticking_light",
+            () -> new TickingLight(BlockBehaviour.Properties.copy(Blocks.LIGHT).noLootTable()));
 
     public static final RegistryObject<Block> CRYSTAL_ORE = registerBlock("crystal_ore",
             () -> new DropExperienceBlock(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(3.0F, 3.0F).sound(SoundType.STONE), UniformInt.of(3, 7)));
