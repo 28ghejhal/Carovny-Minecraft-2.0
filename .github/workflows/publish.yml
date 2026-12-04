@@ -1,5 +1,3 @@
-name: Publish to CurseForge
-
 on:
   release:
     types: [published]
@@ -8,6 +6,10 @@ on:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./the_mod
+
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -29,7 +31,7 @@ jobs:
         with:
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
           curseforge-id: "1839763"
-          files: build/libs/*.jar
+          files: the_mod/build/libs/*.jar
           game-versions: "1.20.1"
           loaders: forge
           release-type: beta
