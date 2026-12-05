@@ -23,11 +23,11 @@ public class TickingLight extends LightBlock {
     }
 
     public void tick(BlockState pState, ServerLevel pLevel, BlockPos pPos, RandomSource pRandom) {
-        if ((pRandom.nextInt(2) == 0)) {
+        if (((pState.getValue(LEVEL) > 10) ? (pRandom.nextInt(4) == 0) : (pRandom.nextInt(2) == 0))) {
             boolean StillExists = IsLighting(pState, pLevel, pPos);
             if(StillExists) {
                 pLevel.scheduleTick(pPos, this, Mth.nextInt(pRandom, 20, 40));
-            }
+                }
         } else {
             pLevel.scheduleTick(pPos, this, Mth.nextInt(pRandom, 20, 40));
         }
