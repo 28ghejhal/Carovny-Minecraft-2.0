@@ -14,5 +14,6 @@
     "block.fratob_witchery.crystal_ore": "Crystal Ore",
     "block.fratob_witchery.deepslate_crystal_ore": "Deepslate Crystal Ore",
 
-    "creativetab.witchery_tab": "Witchery"
+    "creativetab.witchery_tab": "Witchery",
+    "entity.minecraft.villager.witchery.crystalmaster": "Crystal Master"
 }

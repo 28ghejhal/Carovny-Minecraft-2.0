@@ -5,6 +5,7 @@ import com.mojang.logging.LogUtils;
 import net.fratob.witchery.block.ModBlocks;
 import net.fratob.witchery.item.ModCreativeModTabs;
 import net.fratob.witchery.item.ModItems;
+import net.fratob.witchery.util.villagers.ModVillagers;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.common.MinecraftForge;
@@ -35,6 +36,7 @@ public class Witchery {
         // Register ModItems
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
+        ModVillagers.register(modEventBus);
 
         // Register the commonSetup method for modloading*
         modEventBus.addListener(this::commonSetup);
