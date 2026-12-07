@@ -1,3 +1,7 @@
 .gradle/
 build/
 run/
+.gradle/
+build/
+run/
+run-data/
