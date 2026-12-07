@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "crystal",
+  "ingredient": {
+    "item": "fratob_witchery:deepslate_crystal_ore"
+  },
+  "result": "fratob_witchery:crystal"
+}

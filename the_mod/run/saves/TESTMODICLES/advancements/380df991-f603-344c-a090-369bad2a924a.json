@@ -372,5 +372,41 @@
     },
     "done": true
   },
+  "fratob_witchery:recipes/misc/crystal_from_smelting_crystal_ore": {
+    "criteria": {
+      "has_crystal_ore": "2026-12-07 08:46:14 +0100"
+    },
+    "done": true
+  },
+  "fratob_witchery:recipes/misc/crystal_from_blasting_crystal_ore": {
+    "criteria": {
+      "has_crystal_ore": "2026-12-07 08:46:14 +0100"
+    },
+    "done": true
+  },
+  "fratob_witchery:recipes/misc/crystal_from_smelting_deepslate_crystal_ore": {
+    "criteria": {
+      "has_deepslate_crystal_ore": "2026-12-07 08:46:14 +0100"
+    },
+    "done": true
+  },
+  "fratob_witchery:recipes/misc/crystal_from_blasting_deepslate_crystal_ore": {
+    "criteria": {
+      "has_deepslate_crystal_ore": "2026-12-07 08:46:14 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/smoker": {
+    "criteria": {
+      "has_furnace": "2026-12-07 08:46:30 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/coal_block": {
+    "criteria": {
+      "has_coal": "2026-12-07 08:46:36 +0100"
+    },
+    "done": true
+  },
   "DataVersion": 3465
 }
