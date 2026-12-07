@@ -16,11 +16,12 @@ public class ModVillagers {
         DeferredRegister.create(ForgeRegistries.POI_TYPES, Witchery.MODID);
     public static final DeferredRegister<VillagerProfession> VILLAGER_PROFFESIONS = 
         DeferredRegister.create(ForgeRegistries.VILLAGER_PROFESSIONS, Witchery.MODID);
+        
     public static final RegistryObject<PoiType> CRYSTAL_POI = POI_TYPES.register("crystal_poi",
         () -> new PoiType(ImmutableSet.copyOf(ModBlocks.CRYSTAL_ORE.get().getStateDefinition().getPossibleStates()),
         1, 1));
     public static final RegistryObject<VillagerProfession> CRYSTAL_MASTER = 
-        VILLAGER_PROFFESIONS.register("crystalmaster", () -> new VillagerProfession("crystalmaster",
+        VILLAGER_PROFFESIONS.register("crystal_master", () -> new VillagerProfession("crystal_master",
             holder -> holder.get() == CRYSTAL_POI.get(), holder -> holder.get() == CRYSTAL_POI.get(),
             ImmutableSet.of(), ImmutableSet.of(), SoundEvents.VILLAGER_WORK_ARMORER));
     

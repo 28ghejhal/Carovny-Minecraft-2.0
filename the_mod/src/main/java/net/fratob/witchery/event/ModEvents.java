@@ -6,7 +6,6 @@ import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
 import net.fratob.witchery.Witchery;
 import net.fratob.witchery.item.ModItems;
 import net.fratob.witchery.util.villagers.ModVillagers;
-import net.minecraft.world.entity.npc.VillagerProfession;
 import net.minecraft.world.entity.npc.VillagerTrades;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
