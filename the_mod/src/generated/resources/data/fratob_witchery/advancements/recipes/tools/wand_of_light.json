@@ -1,12 +1,12 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_mana_crystal": {
+    "has_light_crystal": {
       "conditions": {
         "items": [
           {
             "items": [
-              "fratob_witchery:mana_crystal"
+              "fratob_witchery:light_crystal"
             ]
           }
         ]
@@ -22,7 +22,7 @@
   },
   "requirements": [
     [
-      "has_mana_crystal",
+      "has_light_crystal",
       "has_the_recipe"
     ]
   ],
