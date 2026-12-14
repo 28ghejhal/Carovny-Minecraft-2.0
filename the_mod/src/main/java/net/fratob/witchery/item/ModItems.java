@@ -24,6 +24,9 @@ public class ModItems {
 
     public static final RegistryObject<Item> WAND_OF_LIGHT = ITEMS.register("wand_of_light",
             () -> new WandOfLightItem(new Item.Properties().stacksTo(1)));
+    public static final RegistryObject<Item> WAND_OF_ICE = ITEMS.register("wand_of_ice",
+            () -> new Item(new Item.Properties().stacksTo(1)));
+
     public static final RegistryObject<Item> CRYSTAL = ITEMS.register("crystal", 
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> MANA_CRYSTAL = ITEMS.register("mana_crystal", 
@@ -39,7 +42,7 @@ public class ModItems {
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> ICE_POWDER = ITEMS.register("ice_powder", 
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> FIRE_POWDER = ITEMS.register("fire_powder", 
+    public static final RegistryObject<Item> FIRE_POWDER = ITEMS.register("fire_powder",
             () -> new Item(new Item.Properties()));
 
       

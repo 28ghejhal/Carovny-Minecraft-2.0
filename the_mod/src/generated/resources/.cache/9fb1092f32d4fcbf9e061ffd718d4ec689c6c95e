@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-13T20:07:32.8240432	Recipes
+// 1.20.1	2026-12-14T22:15:24.743211	Recipes
 a8e3bfdfc931ab49a15b7763cd7dff473985863e data/fratob_witchery/advancements/recipes/misc/crystal_from_blasting_crystal_ore.json
 27a30383fe7885fb2252f3e2bb0487073bbaefb9 data/fratob_witchery/advancements/recipes/misc/crystal_from_blasting_deepslate_crystal_ore.json
 4d076fb75f8611acca8c35c2f2f1b2a8f839cc61 data/fratob_witchery/advancements/recipes/misc/crystal_from_smelting_crystal_ore.json
@@ -7,6 +7,7 @@ a8e3bfdfc931ab49a15b7763cd7dff473985863e data/fratob_witchery/advancements/recip
 c7fc4beb1c8381b071f3c7489a2ccd3c0f416187 data/fratob_witchery/advancements/recipes/misc/ice_crystal.json
 cd9891fbf0f45a90d81036bbf0e227f86890293b data/fratob_witchery/advancements/recipes/misc/light_crystal.json
 1935c46fff308510787e2ed6026f7daef1ca5ea7 data/fratob_witchery/advancements/recipes/misc/mana_crystal.json
+8c318b2384da995bdc827747f33eb5dd49717792 data/fratob_witchery/advancements/recipes/tools/wand_of_ice.json
 188ddd61650db62b8d783cde77e9081e08aee822 data/fratob_witchery/advancements/recipes/tools/wand_of_light.json
 5cad01d5bfed415d23d8863a57578d2c5ec4e278 data/fratob_witchery/recipes/crystal_from_blasting_crystal_ore.json
 ff8345d3605550f61584410c1979f7ba0ac33f7b data/fratob_witchery/recipes/crystal_from_blasting_deepslate_crystal_ore.json
@@ -16,4 +17,5 @@ b2ce03f690273378deace8247402948470eae536 data/fratob_witchery/recipes/crystal_fr
 3acad409dff2e630ce99eb54b2f4e1f2ddcdcc4f data/fratob_witchery/recipes/ice_crystal.json
 3aabb35589c12fe3c63676aaa5dcc9707f67cd0e data/fratob_witchery/recipes/light_crystal.json
 9d0253634408524f8bedc3d1bdacc721d25fa678 data/fratob_witchery/recipes/mana_crystal.json
-9c1aadfef56847c98e025eab90e0e94fa1853d7d data/fratob_witchery/recipes/wand_of_light.json
+3317248e9f7ce9a20a33ce60ff673b7b3e8896af data/fratob_witchery/recipes/wand_of_ice.json
+2e6ec44fc70a1d830efd06f3195d23e9b5ad7be5 data/fratob_witchery/recipes/wand_of_light.json
