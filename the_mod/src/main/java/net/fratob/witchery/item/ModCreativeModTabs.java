@@ -32,6 +32,8 @@ public class ModCreativeModTabs {
                         pOutput.accept(ModItems.ICE_CRYSTAL.get());
                         pOutput.accept(ModItems.FIRE_CRYSTAL.get());
                         pOutput.accept(ModItems.MANA_POWDER.get());
+                        pOutput.accept(ModItems.ICE_POWDER.get());
+                        pOutput.accept(ModItems.FIRE_POWDER.get());
 
 
                         pOutput.accept(ModBlocks.CRYSTAL_ORE.get());

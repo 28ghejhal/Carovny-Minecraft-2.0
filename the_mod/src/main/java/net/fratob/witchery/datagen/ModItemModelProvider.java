@@ -24,6 +24,8 @@ public class ModItemModelProvider extends  ItemModelProvider {
         simpleTtem(ModItems.ICE_CRYSTAL);
         simpleTtem(ModItems.FIRE_CRYSTAL);
         simpleTtem(ModItems.MANA_POWDER);
+        simpleTtem(ModItems.ICE_POWDER);
+        simpleTtem(ModItems.FIRE_POWDER);
         simpleTtem(ModItems.WHITE_BERRIES);
         simpleTtem(ModItems.MANA_BERRIES);
         withExistingParent(ModItems.WAND_OF_LIGHT.getId().getPath(), new ResourceLocation("item/handheld")).texture("layer0", new ResourceLocation(Witchery.MODID, "item/" + ModItems.WAND_OF_LIGHT.getId().getPath()));

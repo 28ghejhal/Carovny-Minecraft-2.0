@@ -29,24 +29,18 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
 
     @Override
     protected void buildRecipes(Consumer<FinishedRecipe> pWriter) {
-        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.MANA_CRYSTAL.get())
-                .pattern("CPC")
-                .pattern("PDP")
-                .pattern("CPC")
-                .define('C', ModItems.CRYSTAL.get())
-                .define('P', ModItems.MANA_POWDER.get())
-                .define('D', Items.DIAMOND)
-                .unlockedBy(getHasName(ModItems.CRYSTAL.get()), has(ModItems.CRYSTAL.get()))
-                .unlockedBy(getHasName(ModItems.MANA_POWDER.get()), has(ModItems.MANA_POWDER.get()))
-                .save(pWriter);
+        CrystalShaped(pWriter, ModItems.MANA_CRYSTAL.get(), ModItems.MANA_POWDER.get());
+        CrystalShaped(pWriter, ModItems.LIGHT_CRYSTAL.get(), Items.GLOWSTONE_DUST);
+        CrystalShaped(pWriter, ModItems.ICE_CRYSTAL.get(), ModItems.ICE_POWDER.get());
+        CrystalShaped(pWriter, ModItems.FIRE_CRYSTAL.get(), ModItems.FIRE_POWDER.get());
 
         ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, ModItems.WAND_OF_LIGHT.get())
                 .pattern("  M")
                 .pattern(" S ")
                 .pattern("S  ")
-                .define('M', ModItems.MANA_CRYSTAL.get())
+                .define('M', ModItems.LIGHT_CRYSTAL.get())
                 .define('S', Items.STICK)
-                .unlockedBy(getHasName(ModItems.MANA_CRYSTAL.get()), has(ModItems.MANA_CRYSTAL.get()))
+                .unlockedBy(getHasName(ModItems.LIGHT_CRYSTAL.get()), has(ModItems.LIGHT_CRYSTAL.get()))
                 .save(pWriter);
 
 
@@ -54,6 +48,20 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
         oreSmelting(pWriter, CRYSTAL_SMELTABLES, RecipeCategory.MISC, ModItems.CRYSTAL.get(), 0.7f, 200, "crystal");
     }
 
+
+
+    private static void CrystalShaped(Consumer<FinishedRecipe> pWriter, ItemLike pResult, ItemLike pPowder) {
+         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, pResult)
+                  .pattern("CPC")
+                  .pattern("PDP")
+                  .pattern("CPC")
+                  .define('C', ModItems.CRYSTAL.get())
+                  .define('P', pPowder)
+                  .define('D', Items.DIAMOND)
+                  .unlockedBy(getHasName(ModItems.CRYSTAL.get()), has(ModItems.CRYSTAL.get()))
+                  .unlockedBy(getHasName(pPowder), has(pPowder))
+                  .save(pWriter);
+    }
     // Sadly minecraft RecipeProvider does not support different MODIDs, so I have to copy all of them once more
 
     protected static void oreSmelting(Consumer<FinishedRecipe> pFinishedRecipeConsumer, List<ItemLike> pIngredients, RecipeCategory pCategory, ItemLike pResult, float pExperience, int pCookingTIme, String pGroup) {

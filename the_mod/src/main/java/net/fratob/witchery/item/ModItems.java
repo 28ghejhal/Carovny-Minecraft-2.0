@@ -37,9 +37,12 @@ public class ModItems {
             
     public static final RegistryObject<Item> MANA_POWDER = ITEMS.register("mana_powder", 
             () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> ICE_POWDER = ITEMS.register("ice_powder", 
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> FIRE_POWDER = ITEMS.register("fire_powder", 
+            () -> new Item(new Item.Properties()));
+
       
-
-
     // Register ModItems to Minecraft through Witchery.java
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
