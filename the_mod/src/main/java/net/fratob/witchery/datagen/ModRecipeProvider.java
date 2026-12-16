@@ -44,11 +44,12 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .save(pWriter);
          
          ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, ModItems.WAND_OF_ICE.get())
-                .pattern("  I")
-                .pattern(" S ")
+                .pattern(" NI")
+                .pattern(" SN")
                 .pattern("S  ")
                 .define('I', ModItems.ICE_CRYSTAL.get())
                 .define('S', Items.STICK)
+                .define('N', Items.IRON_NUGGET)
                 .unlockedBy(getHasName(ModItems.ICE_CRYSTAL.get()), has(ModItems.ICE_CRYSTAL.get()))
                 .save(pWriter);
 

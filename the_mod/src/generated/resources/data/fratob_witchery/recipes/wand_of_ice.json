@@ -5,13 +5,16 @@
     "I": {
       "item": "fratob_witchery:ice_crystal"
     },
+    "N": {
+      "item": "minecraft:iron_nugget"
+    },
     "S": {
       "item": "minecraft:stick"
     }
   },
   "pattern": [
-    "  I",
-    " S ",
+    " NI",
+    " SN",
     "S  "
   ],
   "result": {
