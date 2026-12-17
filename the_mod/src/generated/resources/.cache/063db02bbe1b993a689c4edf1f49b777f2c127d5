@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-13T20:12:46.669926	Item Models: fratob_witchery
+// 1.20.1	2026-12-14T22:15:24.7482095	Item Models: fratob_witchery
 372fefcebf99fd7647473a489be719221e02d453 assets/fratob_witchery/models/item/crystal.json
 ea6230012f3f16d9c5fc8b276f0b529fc89913b0 assets/fratob_witchery/models/item/fire_crystal.json
 e36dbb484b0f900e4bd2cf5e96cefa59c5f3d9cd assets/fratob_witchery/models/item/fire_powder.json
@@ -8,5 +8,6 @@ e36dbb484b0f900e4bd2cf5e96cefa59c5f3d9cd assets/fratob_witchery/models/item/fire
 0ee92711b994db9af381b34390d51b32deb418b3 assets/fratob_witchery/models/item/mana_berries.json
 f1e472bf2c0d33ea9d2ee983e378942fe0a60982 assets/fratob_witchery/models/item/mana_crystal.json
 58729cb3ad548ed155695ba5a4ca196b9f6bdfdb assets/fratob_witchery/models/item/mana_powder.json
+c5818bb8e66eef8c7d6589bde9903a1c2d94bc91 assets/fratob_witchery/models/item/wand_of_ice.json
 8855ee4990288ae2e16dcca482237a1d0f0088a4 assets/fratob_witchery/models/item/wand_of_light.json
 946ab6880b4877e6570cd665db9e95aed53ba54a assets/fratob_witchery/models/item/white_berries.json
