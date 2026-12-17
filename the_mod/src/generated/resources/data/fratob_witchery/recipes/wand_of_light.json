@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
-    "M": {
+    "L": {
       "item": "fratob_witchery:light_crystal"
     },
     "S": {
@@ -10,7 +10,7 @@
     }
   },
   "pattern": [
-    "  M",
+    "  L",
     " S ",
     "S  "
   ],

@@ -26,11 +26,14 @@ public class ModCreativeModTabs {
                         pOutput.accept(ModItems.MANA_BERRIES.get());
 
                         pOutput.accept(ModItems.WAND_OF_LIGHT.get());
+                        pOutput.accept(ModItems.WAND_OF_ICE.get());
+
                         pOutput.accept(ModItems.CRYSTAL.get());
                         pOutput.accept(ModItems.MANA_CRYSTAL.get());
                         pOutput.accept(ModItems.LIGHT_CRYSTAL.get());
                         pOutput.accept(ModItems.ICE_CRYSTAL.get());
                         pOutput.accept(ModItems.FIRE_CRYSTAL.get());
+                        
                         pOutput.accept(ModItems.MANA_POWDER.get());
                         pOutput.accept(ModItems.ICE_POWDER.get());
                         pOutput.accept(ModItems.FIRE_POWDER.get());

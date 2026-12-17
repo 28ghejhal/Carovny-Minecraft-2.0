@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": {
+      "item": "fratob_witchery:ice_crystal"
+    },
+    "N": {
+      "item": "minecraft:iron_nugget"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    " NI",
+    " SN",
+    "S  "
+  ],
+  "result": {
+    "item": "fratob_witchery:wand_of_ice"
+  },
+  "show_notification": true
+}
