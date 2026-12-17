@@ -4,6 +4,7 @@ import java.util.function.Supplier;
 
 import net.fratob.witchery.Witchery;
 import net.fratob.witchery.block.custom.WhiteBerryBushBlock;
+import net.fratob.witchery.block.custom.DestilleryStationBlock;
 import net.fratob.witchery.block.custom.ManaBerryBushBlock;
 import net.fratob.witchery.block.custom.TickingLight;
 import net.fratob.witchery.item.ModItems;
@@ -40,6 +41,10 @@ public class ModBlocks {
             () -> new DropExperienceBlock(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(3.0F, 3.0F).sound(SoundType.STONE), UniformInt.of(3, 7)));
     public static final RegistryObject<Block> DEEPSLATE_CRYSTAL_ORE = registerBlock("deepslate_crystal_ore",
             () -> new DropExperienceBlock(BlockBehaviour.Properties.of().mapColor(MapColor.DEEPSLATE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(4.5F, 3.0F).sound(SoundType.DEEPSLATE), UniformInt.of(3, 7)));
+
+    public static final RegistryObject<Block> DESTILLERY_STATION = registerBlock("destillery_station",
+            () -> new DestilleryStationBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BLOCK).noOcclusion()));
+
 
 
 

@@ -39,6 +39,8 @@ public class ModCreativeModTabs {
                         pOutput.accept(ModBlocks.CRYSTAL_ORE.get());
                         pOutput.accept(ModBlocks.DEEPSLATE_CRYSTAL_ORE.get());
 
+                        pOutput.accept(ModBlocks.DESTILLERY_STATION.get());
+
                     })
                     .build());
 
