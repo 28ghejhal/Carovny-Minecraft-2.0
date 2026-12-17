@@ -1,5 +1,5 @@
 # eclipse
-the_mod/bin
+the_mod/bin/
 *.launch
 .settings
 .metadata
@@ -7,20 +7,21 @@ the_mod/bin
 .project
 
 # idea
-the_mod/out
+the_mod/out/
 *.ipr
 *.iws
 *.iml
 .idea
 
 # gradle
-the_mod/build
-the_mod/.gradle
+the_mod/build/
+the_mod/.gradle/
+*.class
 
 # other
-the_mod/eclipse
-the_mod/run
-the_mod/run-data
+the_mod/eclipse/
+the_mod/run/
+the_mod/run-data/
 
 # Files from Forge MDK
 forge*changelog.txt
