@@ -1,10 +1,12 @@
 package net.fratob.witchery.block.entity;
 
+import java.util.Optional;
+
 import javax.annotation.Nullable;
 
 import org.jetbrains.annotations.NotNull;
 
-import net.fratob.witchery.item.ModItems;
+import net.fratob.witchery.recipe.DestilleryStationRecipe;
 import net.fratob.witchery.screen.DestilleryStationMenu;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -152,7 +154,10 @@ public class DestilleryStationBlockEntity extends BlockEntity implements MenuPro
     }
 
     private void craftItem() {
-        ItemStack result = new ItemStack(ModItems.MANA_CRYSTAL.get(), 1);
+        Optional<DestilleryStationRecipe> recipe = getCurrentRecipe();
+        // It's same as in hasRecipe (null = getLevel().registryAccess() in this moment)
+        ItemStack result = recipe.get().getResultItem(null);
+
         this.itemHandler.extractItem(INPUT_SLOT, 1, false);
 
         this.itemHandler.setStackInSlot(OUTPUT_SLOT, 
@@ -168,11 +173,26 @@ public class DestilleryStationBlockEntity extends BlockEntity implements MenuPro
     }
 
     private boolean hasRecipe() {
-        boolean hasCraftingItem =  this.itemHandler.getStackInSlot(INPUT_SLOT).getItem() == ModItems.MANA_BERRIES.get();
-        ItemStack result = new ItemStack(ModItems.MANA_CRYSTAL.get());
+        Optional<DestilleryStationRecipe> recipe = getCurrentRecipe();
+
+        if(recipe.isEmpty()) {
+            return false;
+        }
+
+        ItemStack result = recipe.get().getResultItem(getLevel().registryAccess());
         
         // Must check also if the output slot isn't full
-        return hasCraftingItem && CanInsertItemIntoOutputSlot(result.getItem()) && CanInsertAmountIntoOutputSlot(result.getCount());
+        return CanInsertItemIntoOutputSlot(result.getItem()) && CanInsertAmountIntoOutputSlot(result.getCount());
+    }
+
+    private Optional<DestilleryStationRecipe> getCurrentRecipe() {
+        SimpleContainer inventory = new SimpleContainer(this.itemHandler.getSlots());
+        // Cycle through all of inventory slots of block
+        for(int i = 0; i < itemHandler.getSlots(); i++) {
+            inventory.setItem(i, itemHandler.getStackInSlot(i));
+        }
+
+        return this.level.getRecipeManager().getRecipeFor(DestilleryStationRecipe.Type.INSTANCE, inventory, level);
     }
 
     private boolean CanInsertItemIntoOutputSlot(Item item) {

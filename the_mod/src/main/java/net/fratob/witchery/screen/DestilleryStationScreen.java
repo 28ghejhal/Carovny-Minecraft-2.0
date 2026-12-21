@@ -10,6 +10,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Inventory;
 
+// Makes screen for destillery station (Screen = what player sees - gui and arrow)
 public class DestilleryStationScreen extends AbstractContainerScreen<DestilleryStationMenu> {
     private static final ResourceLocation TEXTURE =
         new ResourceLocation(Witchery.MODID, "textures/gui/destillery_station_gui.png");

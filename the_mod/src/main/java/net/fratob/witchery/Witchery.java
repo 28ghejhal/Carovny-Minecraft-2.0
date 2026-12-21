@@ -6,6 +6,7 @@ import net.fratob.witchery.block.ModBlocks;
 import net.fratob.witchery.block.entity.ModBlockEntities;
 import net.fratob.witchery.item.ModCreativeModTabs;
 import net.fratob.witchery.item.ModItems;
+import net.fratob.witchery.recipe.ModRecipes;
 import net.fratob.witchery.screen.DestilleryStationScreen;
 import net.fratob.witchery.screen.ModMenuTypes;
 import net.fratob.witchery.util.villagers.ModVillagers;
@@ -43,6 +44,7 @@ public class Witchery {
         ModVillagers.register(modEventBus);
         ModBlockEntities.register(modEventBus);
         ModMenuTypes.register(modEventBus);
+        ModRecipes.register(modEventBus);
 
         // Register the commonSetup method for modloading*
         modEventBus.addListener(this::commonSetup);

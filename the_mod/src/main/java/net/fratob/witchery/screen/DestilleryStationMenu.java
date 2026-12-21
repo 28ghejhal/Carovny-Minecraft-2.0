@@ -16,6 +16,7 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraftforge.common.capabilities.ForgeCapabilities;
 import net.minecraftforge.items.SlotItemHandler;
 
+// Makes menu for destillery station (Menu = slots for putting items)
 public class DestilleryStationMenu extends  AbstractContainerMenu {
     private final DestilleryStationBlockEntity blockEntity;
     private final Level level;
@@ -45,7 +46,6 @@ public class DestilleryStationMenu extends  AbstractContainerMenu {
         addDataSlots(data);
     }
 
-    // All this copied - start
     public boolean isCrafting() {
         return data.get(0) > 0;
     }
