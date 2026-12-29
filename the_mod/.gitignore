@@ -5,3 +5,4 @@ run/
 build/
 run/
 run-data/
+*.class

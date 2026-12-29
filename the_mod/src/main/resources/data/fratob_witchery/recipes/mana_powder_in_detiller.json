@@ -1,0 +1,12 @@
+{
+    "type": "fratob_witchery:distilling",
+    "ingredients": [
+        {
+            "item": "fratob_witchery:mana_powder"
+        }
+    ],
+    "output": {
+        "item": "fratob_witchery:mana_crystal",
+        "count": 3
+    }
+}
