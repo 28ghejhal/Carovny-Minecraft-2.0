@@ -3,6 +3,9 @@ package net.fratob.witchery;
 import com.mojang.logging.LogUtils;
 
 import net.fratob.witchery.block.ModBlocks;
+
+import net.fratob.witchery.entity.ModEntities;
+import net.fratob.witchery.entity.client.owlrenderer;
 import net.fratob.witchery.block.entity.ModBlockEntities;
 import net.fratob.witchery.item.ModCreativeModTabs;
 import net.fratob.witchery.item.ModItems;
@@ -10,6 +13,7 @@ import net.fratob.witchery.recipe.ModRecipes;
 import net.fratob.witchery.screen.DestilleryStationScreen;
 import net.fratob.witchery.screen.ModMenuTypes;
 import net.fratob.witchery.util.villagers.ModVillagers;
+import net.minecraft.client.renderer.entity.EntityRenderers;
 import net.minecraft.client.gui.screens.MenuScreens;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraftforge.api.distmarker.Dist;
@@ -42,6 +46,7 @@ public class Witchery {
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
         ModVillagers.register(modEventBus);
+        ModEntities.register(modEventBus);
         ModBlockEntities.register(modEventBus);
         ModMenuTypes.register(modEventBus);
         ModRecipes.register(modEventBus);
@@ -80,6 +85,7 @@ public class Witchery {
     public static class ClientModEvents {
         @SubscribeEvent
         public static void onClientSetup(FMLClientSetupEvent event) {
+            EntityRenderers.register(ModEntities.OWL.get(), owlrenderer::new);
             // Connect menu and screen
             MenuScreens.register(ModMenuTypes.DESTILLERY_STATION.get(), DestilleryStationScreen::new);
 
